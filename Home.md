@@ -1,4 +1,4 @@
-Welcome to the Radelite's BEE2 Addon wiki!
+Welcome to the Radelite BEE2 package wiki!
 
 **Installation:**
 
