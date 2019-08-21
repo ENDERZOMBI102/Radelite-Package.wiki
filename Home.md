@@ -18,7 +18,7 @@ You found more content made by Radelite or found a bug?  Before posting an issue
 
 This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelite_BEE2_package/wiki/Home#to-do) at the bottom of this page to check what's missing.
 
-## Items ##
+## [[Items]] ##
 
 - [[Embedded Buttons]]
 - [[Activator Cubes]]
@@ -35,7 +35,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - [[Turret Detector]]
 - [[Water Block]]
 
-## Styles ##
+## [[Styles]] ##
 
 - [[RatMan]]
 
@@ -47,7 +47,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - Goo like water generation
 - Brush template system (See BEE)
 - Fix [[RatMan]] style
-- Fix The Water Block
-- Skybox need to be “lighted”
+- Fix The [[Water Block]]
+- [[Skybox 1x1]] needs to be “lighted”
 - Fix the glitch with Gravity/Paint guns that happen if they're both taken
-- Radio needs other textures
+- [[Radio]] needs other textures for clean style
