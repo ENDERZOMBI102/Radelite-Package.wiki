@@ -2,7 +2,7 @@ The **Skybox** is an decorative item made by Radelite and ENDERZOMBI102.
 
 ## Usage
 
-In the spot it is placed, it will open up a small hole on the panel. Inside it, there's a small bush and under that, a big white surface. It also doesn't provide lightning.
+In the spot it is placed, it will open up a small hole on the panel. Inside it, there's a small bush and under that, a big white surface. It also doesn't provide lightning (for now).
 
 
 
