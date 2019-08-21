@@ -6,7 +6,7 @@ The **Radio** is a pack of three props and one small table. These props include 
 
 ## Gallery
 
-<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/painted_activator.png" width="64" height="64" />
+<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/radio.png" width="64" height="64" />
 
 The Radio Icon.
 
