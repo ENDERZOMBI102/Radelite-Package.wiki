@@ -1,11 +1,11 @@
-Welcome to the Radelite BEE2 package wiki!
+Welcome to the Radelite's BEE2 package wiki!
 
 **Installation:**
 
-1)download the release
+1) Download the release
 
-2)take the zip and move it to the packages folder inside BEE2 directory
+2) Take the .zip and move it to the packages folder inside your BEE2 directory
 
-3)launch BEE
+3) Launch BEE
 
-4)enjoy!
+4) Enjoy!
