@@ -10,6 +10,6 @@ The **Radio** is a pack of three props and one small table. These props include 
 
 The Radio Icon.
 
-<img src="https://i1.theportalwiki.net/img/b/b4/Portal_Radio.png" width="180" height="299" />
+<img src="https://cdn.discordapp.com/attachments/606247538206572544/613345954397028356/20190820131643_1.jpg" width="640" height="360" />
 
 The Radio itself.
