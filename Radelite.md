@@ -33,5 +33,3 @@ I wasn't able to find anything about this. Leave the guy alone, he left us amazi
 [His SoundCloud](https://soundcloud.com/user-373347152)
 
 [His ArtStation](https://www.artstation.com/dosistheos)
-
-[His Outlook](radelite@outlook.com)
