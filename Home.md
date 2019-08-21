@@ -20,20 +20,20 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 
 ## Items ##
 
-- Embedded Buttons
-- Activator Cubes
-- Fire Panel
-- Gravity Gun Mk1
-- Gravity Gun Mk2
-- Cube Triggers
-- Living Panels (Center)
-- Portal Detector
-- Paint Gun Mk1
-- Paint Gun Mk2
-- Radio
-- SkyBox 1x1
-- Turret Detector
-- Water Block
+- [[Embedded Buttons]]
+- [[Activator Cubes]]
+- [[Fire Panel]]
+- [[Gravity Gun Mk1]]
+- [[Gravity Gun Mk2]]
+- [[Cube Triggers]]
+- [[Living Panels (Center)]]
+- [[Portal Detector]]
+- [[Paint Gun Mk1]]
+- [[Paint Gun Mk2]]
+- [[Radio]]
+- [[SkyBox 1x1]]
+- [[Turret Detector]]
+- [[Water Block]]
 
 ## Styles ##
 
