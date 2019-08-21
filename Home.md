@@ -37,7 +37,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 
 ## Styles ##
 
-- RatMan
+- [[RatMan]]
 
 ## To-Do ##
 
@@ -46,7 +46,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - Documentation on all items
 - Goo like water generation
 - Brush template system (See BEE)
-- Fix RatMan style
+- Fix [[RatMan]] style
 - Fix The Water Block
 - Skybox need to be “lighted”
 - Fix the glitch with Gravity/Paint guns that happen if they're both taken
