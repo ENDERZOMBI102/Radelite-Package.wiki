@@ -1,0 +1,1 @@
+The **Portal Detector** emits a signal when a portal is placed on it, it comes with black, white , portal 1 and portal 2 (by libbybapa) versions
