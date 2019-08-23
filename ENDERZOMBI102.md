@@ -12,12 +12,12 @@ Project	| Game/PL
 --------|----------
 ENDERCRAFT 1 | Minecraft
 ------|-
-The Survivalist	Minecraft
-The PuzzleMaker	Portal 2
-Madder Translition	Portal 2
-Radelite Package	BEE2.4
-Bedrock Laboratories 	Minecraft Bedrock
-POS	Batch
-updaBEEr	Python
-Bavir	Batch
+The Survivalist	| Minecraft
+The PuzzleMaker	| Portal 2
+Madder Translition	| Portal 2
+Radelite Package	| BEE2.4
+Bedrock Laboratories |	Minecraft Bedrock
+POS	 | Batch
+updaBEEr	| Python
+Bavir	| Batch
 
