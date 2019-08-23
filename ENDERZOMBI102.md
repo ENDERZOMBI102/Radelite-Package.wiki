@@ -11,7 +11,6 @@ In that time he accumulated 17 projects. And now they are 21/2
 Project	| Game/PL
 --------|----------
 ENDERCRAFT 1 | Minecraft
-------|-
 The Survivalist	| Minecraft
 The PuzzleMaker	| Portal 2
 Madder Translition	| Portal 2
@@ -20,4 +19,5 @@ Bedrock Laboratories |	Minecraft Bedrock
 POS	 | Batch
 updaBEEr	| Python
 Bavir	| Batch
+Unsynced | Geometry Dash
 
