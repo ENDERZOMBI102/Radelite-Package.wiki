@@ -12,7 +12,7 @@ Welcome to the Radelite's BEE2 package wiki!
 
 ## Home ##
 
-Hi there! This package plans to port all items made by [[Radelite]] to the latest version of [[BEE2]]. You can download BEE2 here: [![BEE2.4 Releases](https://img.shields.io/github/downloads/BEEmod/BEE2.4/total.svg?label=App)](https://github.com/BEEmod/BEE2.4/releases)
+Hi there! This package plans to port all items made by [[Radelite]] to the latest version of [[BEE2]]. Find out who have contributed on [[Developers and Contributors]]. You can download BEE2 here: [![BEE2.4 Releases](https://img.shields.io/github/downloads/BEEmod/BEE2.4/total.svg?label=App)](https://github.com/BEEmod/BEE2.4/releases)
 
 You found more content made by Radelite or found a bug?  Before posting an issue be sure to check the list of known issues.
 
