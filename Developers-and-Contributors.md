@@ -8,3 +8,4 @@ This is a list of all the people who have helped with the development of the Rad
 | Niin31 | Helped [[Radelite]] with all of the guns. |
 | Linking-yellow | Helped [[Radelite]] with all of the guns, except [[Gravity Gun Mk1]] |
 | [Flash4433](https://github.com/Flash4433) | Play-Tester. Made the icons for the [[Living Panel (Center)]] and wrote this wiki. Has his own Signage Package that works with this package. |
+| bisqwit | Helped [[Radelite]] with the [[Large Living Panel]] and the [[Vertical Door]]|
