@@ -3,6 +3,7 @@
     * [[Items]]
     * [[Styles]]
 * Useful Information
+    * [[FAQ]]
     * [[Developers and Contributors]]
         * [[Radelite]]
         * [[ENDERZOMBI102]]
