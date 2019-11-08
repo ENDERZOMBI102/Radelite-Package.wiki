@@ -1,4 +1,4 @@
-* This item has been removed temporally, since we had a older version, some players already had the official lib_trig and, according to [BEE2-Items#3072](https://github.com/BEEmod/BEE2-items/issues/3072), it's going to be added officialy.
+* This item has been removed temporally, since we had a older version, some players already had the official lib_trig and as such selected the wrong one and, according to [BEE2-Items#3072](https://github.com/BEEmod/BEE2-items/issues/3072), it's going to be added officialy.
 
 The **Cube Triggers** are a pack of triggers made by Radelite and remaked by Libbybapa.
 
