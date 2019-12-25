@@ -25,17 +25,15 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - [[Fire Panel]]
 - [[Gravity Gun]] Mk1
 - [[Gravity Gun]] Mk2
-- [[Cube Triggers]]
-- [[Living Panels Center]]
-- [[Large Living panel]]
-- [[Living Panel Offset]]
-- [[Portal Detector]]
+- [[Living Panel]]
+- [[Large Living Panel]]
 - [[Paint Gun]] Mk1
 - [[Paint Gun]] Mk2
+- [[Portal Detector]]
 - [[Radio]]
 - [[SkyBox 1x1]]
+- [[Trigger Kill]]
 - [[Turret Detector]]
-- [[Vertical Door]]
 - [[Water Block]]
 
 ## [[Styles]] ##
