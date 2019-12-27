@@ -14,6 +14,7 @@ The **Activator Cubes** can be a great test chamber element, however, the player
 <img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/dropped_activator.png" width="64" height="64" />
 <img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/pickeddropped_activator.png" width="64" height="64" />
 
+‎
 <img src="https://cdn.discordapp.com/attachments/606247538206572544/613345094682148875/20190820131122_1.jpg" width="640" height="360" />
 
 Gameplay.
