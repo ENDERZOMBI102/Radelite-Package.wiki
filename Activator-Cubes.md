@@ -1,6 +1,6 @@
 The **Activator Cubes** are a set of three special cubes created by Radelite, ENDERZOMBI102 and Flash4433. The cubes output when you activate them. You can change the way to activate them with `CubeType`.
 
-The **Fizzled Activator Cube** outputs when it's fizzled. The **Painted Activator Cube** outputs when it's painted. The **Picked Activator Cube** outputs when it's picked up. The **Dropped Activator** Cube outputs when it's dropped. The Picked **Dropped Activator Cube** outputs when it's picked up, but the output stops when it's dropped.
+The **Fizzled Activator Cube** outputs when it's fizzled. The **Painted Activator Cube** outputs when it's painted. The **Picked Activator Cube** outputs when it's picked up. The **Dropped Activator Cube** outputs when it's dropped. The Picked **Dropped Activator Cube** outputs when it's picked up, but the output stops when it's dropped.
 
 ## Usage
 
