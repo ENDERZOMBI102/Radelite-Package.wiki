@@ -2,10 +2,17 @@ This is a list of all the people who have helped with the development of the Rad
 
 | Name | Description |
 | - | - |
-| [Radelite](https://steamcommunity.com/id/RADELITE) | Main developer of all of the content in this package. We don't have much info, but we think he is currently an athlete. |
+| [[Radelite]] | Main developer of all of the content in this package. He has quit P2 modding, and moved on to Skyrim/Fallout modding. |
 | [[ENDERZOMBI102]] | Main maker of this package. Wants to make Radelite's mods work on BEE2.4. |
-| [Libbybapa](https://github.com/Libbybapa) | Big Helper. Made his own Cube Triggers that work better than Radelite's old ones and is always helping us. |
+| [[Flash4433]] | Made some icons, fixed some items and even created new versions for said items. Also wrote this wiki. Hi! |
+| [Libbybapa](https://github.com/Libbybapa) | Made his own package, Cube Triggers, and is currently making a new version of the [[Living Panel]] and [[Large Living Panel]] for over a month now. |
+
+***
+
+These people helped Radelite while he was still making these mods, at maximum 3 years ago.
+
+| Name | Description |
+| - | - |
 | Niin31 | Helped [[Radelite]] with all of the guns. |
-| Linking-yellow | Helped [[Radelite]] with all of the guns, except [[Gravity Gun Mk1]] |
-| [Flash4433](https://github.com/Flash4433) | Play-Tester. Made the icons for the [[Living Panel (Center)]] and wrote this wiki. Has his own Signage Package that works with this package. |
-| bisqwit | Helped [[Radelite]] with the [[Large Living Panel]] and the [[Vertical Door]]|
+| Linking-yellow | Helped [[Radelite]] with all of the guns, except [[Gravity Gun]] Mk1. |
+| bisqwit | Helped [[Radelite]] with the [[Large Living Panel]].|
