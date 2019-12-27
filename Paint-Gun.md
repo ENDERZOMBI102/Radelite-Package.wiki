@@ -8,10 +8,6 @@ The **Paint Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] 
 
 <img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/paint_gun_mk1.png" width="64" height="64" />
 
-## Trivia
-
-* The **Paint Gun** used to use gel blobs, which used more performance but, more importantly, could cause seizures to certain people, because of the quick changing colors on the screen. Luckily, the blobs were switched out as fast as possible for simple small spheres, that don't cause any sort of issues, before anything serious happened.
-
 ## Future
 
 In the future, the **Paint Gun** will have a **MK3**, that uses the **MK2** as a base. However, instead of **Cleansing Gel**, it uses **Reflection Gel**, an unused gel type that reflects lasers. BEE2 has this gel as an item.
