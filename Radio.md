@@ -1,8 +1,8 @@
-The **Radio** is a pack of three props and one small table, made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. These props include a Radio that plays music when close, a coffee cup and a clipboard. It resembles the Radio from the Portal 1 Intro.
+The **Radio** is a pack of three props and one small table, made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. These props include a **Radio** that plays music when close, a coffee cup and a clipboard. It resembles the **Radio** from the Portal 1 Intro.
 
 ## Usage
 
- The Radio serves as a simple decorative prop. It can be rotated 360° Degrees. All props are stuck to the ground to not allow exploiting, and so the player doesn't lose time playing around with the props. The music the radio plays is an up-tempo version of the tune from the end of Portal ("Still Alive").
+ The **Radio** serves as a simple decorative prop. It can be rotated 360° Degrees. All props are stuck to the ground to not allow exploiting, and so the player doesn't lose time playing around with the props. The music the **radio** plays is an up-tempo version of the tune from the end of Portal ("Still Alive").
 
 ## Gallery
 
