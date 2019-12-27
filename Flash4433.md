@@ -1,9 +1,14 @@
-**Flash4433** is a PlayTested. He met [[ENDERZOMBI102]] in the BEE2 Discord Server and decided to help him when he asked for help. He made all of the icons for the Living Panels ([[Living Panel Center]], [[Large Living panel]] and [[Living Panel Offset]]), wrote most of this wiki and is currently making a signage package for [[BEE2]] that also includes some signages related to this package! It isn't complete yet, but check it out if you want. ![GitHub All Releases](https://img.shields.io/github/downloads/Flash4433/Custom-Signages-BEE2_Misc/total?color=Green&label=Package)
+**Flash4433** is one of the creators of this package. He met [[ENDERZOMBI102]] in the BEE2 Discord Server and decided to help him when he asked for help. He made some icons, fixed some items and even created new versions for said items. He also wrote most of this wiki. He helped a lot making this package functional.
 
+He was making a signage pack for BEE2.4, but scrapped it since it wasn't that useful. He might finish that package if he ends up making some signage for Radelite's Package, if he even remembers how to do signage.
+
+### Quote
 > I can't change those capitalization issues ;-;
-
 ## Links
 
-[My GitHub](https://github.com/Flash4433)
+[GitHub](https://github.com/Flash4433)
 
-[My Steam](https://steamcommunity.com/id/Flash4433/)
+Discord: Flash4433#1780
+
+[Steam](https://steamcommunity.com/id/Flash4433/)
+
