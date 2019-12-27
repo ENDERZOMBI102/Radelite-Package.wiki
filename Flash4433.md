@@ -2,6 +2,8 @@
 
 He was making a signage pack for BEE2.4, but scrapped it since it wasn't that useful. He might finish that package if he ends up making some signage for Radelite's Package, if he even remembers how to do signage.
 
+He started HighSchool in 2019/2020, and he's making a game. Check out his Steam's Artwork section for updates. There might not be new ones, but he's always making progress.
+
 ### Quote
 > I can't change those capitalization issues ;-;
 ## Links
