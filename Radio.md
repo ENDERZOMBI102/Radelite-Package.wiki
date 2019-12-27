@@ -9,7 +9,6 @@ The **Radio** is a pack of three props and one small table, made by [[Radelite]]
 <img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/radio.png" width="64" height="64" />
 
 ‎
-
 <img src="https://cdn.discordapp.com/attachments/606247538206572544/613345954397028356/20190820131643_1.jpg" width="640" height="360" />
 
 Gameplay.
