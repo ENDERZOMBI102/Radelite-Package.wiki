@@ -1,4 +1,4 @@
-**Radelite** is the maker of all of the content on this package. He made these files for [[BEE]] around 2013 to 2016. According to the description on his youtube channel, he left Portal 2 modding and mapping.
+**Radelite** is the maker of all of the content on this package. He made these files for [[BEE]] around 2013 to 2016. According to the description on his youtube channel, he left Portal 2 modding and mapping and moved on to Skyrim/Fallout Modding.
 
 ### Summary
 > 3d-2d design artist, musician, video game modder and more
