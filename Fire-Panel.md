@@ -1,8 +1,8 @@
-The Fire Panel is a item created by Radelite, ENDERZOMBI102 and Flash4433. It damages the player when it touch the flames. The flames  are 5 env_fire's.
+The **Fire Panel** is a item created by Radelite, ENDERZOMBI102 and Flash4433. It damages the player when it touch the flames. The flames  are 5 env_fire's.
 
 ## Usage
 
-For now, the Fire Panel is only a decorative item. A _deadly_ decorative item.
+For now, the **Fire Panel** is only a decorative item. A _deadly_ decorative item.
 
 ## Gallery
 
