@@ -4,7 +4,7 @@ The **Fizzled Activator Cube** outputs when it's fizzled. The **Painted Activato
 
 ## Usage
 
-The Activator Cubes can be a great test chamber element, however, the player might not know how they work. For that, it would be great the help of signage.
+The **Activator Cubes** can be a great test chamber element, however, the player might not know how they work. For that, it would be great the help of signage.
 
 ## Gallery
 
