@@ -10,6 +10,6 @@ For now, the **Fire Panel** is only a decorative item. A _deadly_ decorative ite
 
 ## Future
 
-In the future, it will have a input connection system, that makes the flames deactivate and activate. By using this with a [[Portal Detector]] (and perhaps a Delayer), you can give the illusion that the gel is killing the flames. There's no way to detect Gel, sadly.
+In the future, it will have a input connection system, that makes the flames deactivate and activate. By using this with a [[Portal Detector]] (and perhaps a **Delayer**), you can give the illusion that the gel is killing the flames. There's no way to detect Gel, sadly.
 
-It will also have two alternate version: a single giant flame of the size of a voxel, and realistic flames on a pile of rubble on the ground.
+It will also have two alternate version: a **single giant flame** of the size of a voxel, and **realistic flames** on a pile of rubble on the ground. (Realistic in the sense that the flames actually have a source.)
