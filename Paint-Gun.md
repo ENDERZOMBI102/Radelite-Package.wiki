@@ -1,5 +1,7 @@
 > **Note:** If you're looking for the other set of **guns**, check [[Gravity Gun]].
 
+> **Warning** DO NOT use items from the two different sets in one chamber, as bugs will happen. They might be impossible to fix. However, if you use two items from the same set, they will work properly, removing the older one and adding the new one.
+
 The **Paint Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. It's a portal gun that can't shoot portals. Instead, it shoots **Bounce Gel** and **Speed Gel**, like in Aperture TAG. There's a **Paint Gun MK1** and a **Paint Gun MK2**.
 
 ## Usage
