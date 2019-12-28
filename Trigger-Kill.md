@@ -1,4 +1,4 @@
-The **Trigger Kill** is an item made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. [[Flash4433]] completely remade the item.
+The **Trigger Kill** is an item made by [[Radelite]] and [[Flash4433]]. [[Flash4433]] completely remade the item.
 
 It's a Trigger that, if the player touches it, instantly dies.
 
