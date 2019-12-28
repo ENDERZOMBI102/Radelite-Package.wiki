@@ -6,6 +6,6 @@
 
 ## Gallery
 
-![Ratman Drawing](https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/styles/ratman.png)
+![Ratman Drawing](https://github.com/ENDERZOMBI102/ratman/blob/master/resources/BEE2/styles/ratman.png)
 
 RatMan icon in the style chooser window.
