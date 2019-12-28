@@ -6,7 +6,7 @@ He started HighSchool in 2019/2020, and he's making a game. Check out his Steam'
 
 ### Quote
 > I can't change those capitalization issues ;-;
-## Links
+## Connections
 
 [GitHub](https://github.com/Flash4433)
 
