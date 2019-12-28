@@ -14,7 +14,7 @@ Welcome to the Radelite's BEE2 package wiki!
 
 Hi there! This package plans to port all items made by [[Radelite]] to the latest version of [[BEE2]]. Find out who have contributed on [[Developers and Contributors]]. You can download BEE2 here: [![BEE2.4 Releases](https://img.shields.io/github/downloads/BEEmod/BEE2.4/total.svg?label=App)](https://github.com/BEEmod/BEE2.4/releases)
 
-You found more content made by Radelite or found a bug?  Before posting an issue be sure to check the list of known issues.
+You found more content made by Radelite or found a bug?  Before posting an issue be sure to check the list of known issues, in [[FAQ]].
 
 This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelite_BEE2_package/wiki/Home#to-do) at the bottom of this page to check what's missing.
 
@@ -44,12 +44,19 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 
  Things which still need to be done:
 
-- Documentation on all items
+
 - Replace Screenshots with better ones
-- Goo like water generation
-- Brush template system (See BEE)
-- Fix [[RatMan]] style
-- Fix The [[Water Block]]
-- [[Skybox 1x1]] needs to be “lighted”
-- Fix the glitch with Gravity/Paint guns that happen if they're both taken
-- [[Radio]] needs other textures for clean style
+- Goo like Water generation for [[Water Block]]
+- Brush template system (See BEE) (?)
+- Fix the glitch with the [[Gravity Gun]] and [[Paint Gun]] that happens if they're both taken
+- Documentation on all items
+- Fix [[RatMan]] Style (Static Stairs)
+- Make Guns use the Portal Gun Pedestal
+- Make new and working icons for the collection files (when a set of items fills one slot)
+- Fix [[Skybox]]
+- Fix [[Water Block]]
+- Add connections to the [[Fire Panel]]
+- Alternate versions of items for different styles
+- [[Paint Gun]] MK3 and [[Gravity Gun]] MK3, `button_type`
+- Make new models
+- Rework Wiki
