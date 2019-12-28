@@ -1,3 +1,5 @@
+> **Note:** If you're looking for the other set of **guns**, check [[Gravity Gun]].
+
 The **Paint Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. It's a portal gun that can't shoot portals. Instead, it shoots **Bounce Gel** and **Speed Gel**, like in Aperture TAG. There's a **Paint Gun MK1** and a **Paint Gun MK2**.
 
 ## Usage
@@ -10,4 +12,4 @@ The **Paint Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] 
 
 ## Future
 
-In the future, the **Paint Gun** will have a **MK3**, that uses the **MK2** as a base. However, instead of **Cleansing Gel**, it uses **Reflection Gel**, an unused gel type that reflects lasers. BEE2 has this gel as an item.
+In the future, the **Paint Gun** will have a **MK3**, that uses the **MK2** as a base. However, instead of **Cleansing Gel**, it uses **Reflection Gel**, an unused gel type that reflects lasers. BEE2 has this gel as an item. This will allow us to use `button_type`.
