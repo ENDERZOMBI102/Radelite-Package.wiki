@@ -2,8 +2,9 @@
 * Features
     * [[Items]]
     * [[Styles]]
-* Useful Information
+* Useful Information 
     * [[FAQ]]
+    * [[BEE2]]
     * [[Developers and Contributors]]
         * [[Radelite]]
         * [[ENDERZOMBI102]]
