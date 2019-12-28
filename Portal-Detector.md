@@ -11,3 +11,7 @@
 ## Future
 
 In the future, it will have a alternate version without the model. This makes it an invisible portal detector, as the panel will look as normal as ever. We'll also need another version, so we can use `button_type`.
+
+## Trivia
+
+This is the first item ENDERZOMBI102 ported, it is also the reason that ported to this port of the Radelie's Adoons to BEE2.4, "I LOVED this idea, so i decided to experiment a new thing and port it to the latest BEEmod version" ~ENDERZOMBI102
