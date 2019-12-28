@@ -1,8 +1,8 @@
-**RatMan** is a style in BEE2, created by Radelite and ENDERZOMBI102. It's the only style in the package and currently doesn't work. The crash originates from some sort of missing font "-font".
+**RatMan** is a style in BEE2, created by Radelite and ENDERZOMBI102. It's the only style in the package and it's still in progress. It's working, but Static Stairs (Stairs that don't have connections) crash the compiler.
 
 ## Official Description
 
-*Radelite's RatMan style, ported by ENDERZOMBI102. ratman style include all Radelite's items.*
+> Radelite's RatMan style, ported by ENDERZOMBI102. ratman style include all Radelite's items.
 
 ## Gallery
 
