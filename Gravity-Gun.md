@@ -1,4 +1,4 @@
-> **Note:** If you're looking for the other set of **guns**, check [[Gravity Gun]].
+> **Note:** If you're looking for the other set of **guns**, check [[Paint Gun]].
 
 The **Gravity Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. It's a portal gun that can't shoot portals. Instead, it **pulls props** towards the player, or **pushes props** away from the player, like in **Half-Life 2**. There's a **Gravity Gun MK1** and a **Gravity Gun MK2**.
 
