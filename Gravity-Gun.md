@@ -6,7 +6,7 @@ The **Gravity Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]
 
 ## Usage
 
- Although the **Gravity Gun** doesn't allow the player to shoot portals (however, autoportals still work), it gives the player a brand new mechanic to play around with. The **MK1** **pulls and pushes props**, as they're always both equipped, but the **MK2** can also make **props float upwards**, however, unlike the **MK1**, you can only have one power equipped at the time, and the other key switches the gel type. **MK1** should be used if there's parts of your map where you have to be fast with your inputs, and the **MK2** should be used if it's a slow-paced map. Play Half-Life 2 for more ideas.
+ Although the **Gravity Gun** doesn't allow the player to shoot portals (however, autoportals still work), it gives the player a brand new mechanic to play around with. The **MK1** **pulls and pushes props**, as they're always both equipped, but the **MK2** can also make **props float upwards**, however, unlike the **MK1**, you can only have one power equipped at the time, and the other key switches the gun's operation. **MK1** should be used if there's parts of your map where you have to be fast with your inputs, and the **MK2** should be used if it's a slow-paced map. Play Half-Life 2 for more ideas.
 
 ## Gallery
 
