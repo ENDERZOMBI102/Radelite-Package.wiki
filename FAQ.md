@@ -1,12 +1,9 @@
 This package is still a long way from finished, so it may include some bugs. We will update this page if there are any more problems. If your issue isn't in this list, feel free to post it on Issues and, if possible, include the log and a screenshot (if needed).
 
-### When I have any of the Radelite's Items in the test chamber, the doors at the entrance disappear!
+### The [[Water Block]]/[[Skybox]] isn't working properly!
 
-This is just a visual glitch, the doors are still working. There's also a small lag spike, but as soon as you leave the entrance everything goes back to normal.
+ Those items aren't finished yet, and they're currently bugged/glitched. Don't use them yet. If you have any idea how to fix them, or perhaps a improvement, feel free to open an issue.
 
-### BEE2 Icon Glitches
+### I have an idea/suggestion!
 
-We are still working on fixing these. These include:
-
-- No multi icon for "Multi Items" ([[Embedded Buttons]], [[Activator Cubes]], [[Large Living Panel]], [[Living Panel OffSet]])
-- No icon for [[Large Living Panel]] (Portal 1 Wall) and [[Vertical Door]]
+Of course! Please open a issue explaining what's your idea/suggestion! Make sure to leave as much information as possible, and thanks! :D
