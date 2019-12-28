@@ -5,7 +5,19 @@ Ehm sorry reader i have go wrong, this is the entry.
 ENDERZOMBI102, for short EZ102, is a IT student, he likes very much (maybe too much) Minecraft and the Portal series, his first contanct with BEE is on 2017/8 and he immediately thinks about a custom package, he waited literally a year for starting this package.
 In that time he accumulated 17 projects. And now they are 21/2
 
-[EZ102’s github](https://github.com/ENDERZOMBI102)
+## Connections
+
+[Github](https://github.com/ENDERZOMBI102)
+
+[Youtube](https://www.youtube.com/channel/UCz1AJQH5HSHSdTOi9XsDWhQ)
+
+[Glitch](https://glitch.com/@ENDERZOMBI102)
+
+[Twitch](https://www.twitch.tv/enderzombi102)
+
+[CurseForge](https://www.curseforge.com/members/enderzombi102/projects)
+
+[Steam](https://steamcommunity.com/profiles/76561198374875359)
 
 
 Project	| Game/PL
