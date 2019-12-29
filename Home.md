@@ -49,7 +49,6 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - Goo like Water generation for [[Water Block]]
 - Brush template system (See BEE) (?)
 - Fix the glitch with the [[Gravity Gun]] and [[Paint Gun]] that happens if they're both taken
-- Documentation on all items
 - Fix [[RatMan]] Style (Static Stairs)
 - Make Guns use the Portal Gun Pedestal
 - Make new and working icons for the collection files (when a set of items fills one slot)
@@ -60,4 +59,3 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - Alternate versions of items for different styles
 - [[Paint Gun]] MK3 and [[Gravity Gun]] MK3, `button_type`
 - Make new models
-- Rework Wiki
