@@ -5,7 +5,7 @@ This is a list of all the people who have helped with the development of the Rad
 | [[Radelite]] | Main developer of all of the content in this package. He has quit P2 modding, and moved on to Skyrim/Fallout modding. |
 | [[ENDERZOMBI102]] | Main maker of this package. Wants to make Radelite's mods work on BEE2.4. |
 | [[Flash4433]] | Made some icons, fixed some items and even created new versions for said items. Also wrote this wiki. Hi! |
-| [Libbybapa](https://github.com/Libbybapa) | Made his own package, Cube Triggers, and is currently making a new version of the [[Living Panel]] and [[Large Living Panel]] for over a month now. |
+| [Libbybapa](https://github.com/Libbybapa) | Made his own package, Cube Triggers, and is currently making a new version of the [[Living Panel]] and Large [[Living Panel]] for over a month now. |
 
 ***
 
