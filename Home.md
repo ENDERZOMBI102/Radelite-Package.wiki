@@ -31,7 +31,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - [[Paint Gun]] Mk2
 - [[Portal Detector]]
 - [[Radio]]
-- [[SkyBox 1x1]]
+- [[SkyBox]]
 - [[Trigger Kill]]
 - [[Turret Detector]]
 - [[Water Block]]
