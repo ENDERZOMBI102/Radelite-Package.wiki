@@ -56,7 +56,7 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - Fix [[Skybox]]
 - Fix [[Water Block]]
 - Add connections to the [[Fire Panel]]
-- Make [[Embedded Button]]'s (Sphere) entrance spherical
+- Make [[Embedded Buttons]] (Sphere) entrance spherical
 - Alternate versions of items for different styles
 - [[Paint Gun]] MK3 and [[Gravity Gun]] MK3, `button_type`
 - Make new models
