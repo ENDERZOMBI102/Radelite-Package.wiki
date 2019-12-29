@@ -25,8 +25,8 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - [[Fire Panel]]
 - [[Gravity Gun]] Mk1
 - [[Gravity Gun]] Mk2
-- [[Living Panel]]
-- Large [[Living Panel]]
+- [[Living Panels]]
+- Large [[Living Panels]]
 - [[Paint Gun]] Mk1
 - [[Paint Gun]] Mk2
 - [[Portal Detector]]
