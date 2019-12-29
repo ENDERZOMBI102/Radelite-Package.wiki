@@ -15,4 +15,4 @@ These people helped Radelite while he was still making these mods, at maximum 3 
 | - | - |
 | Niin31 | Helped [[Radelite]] with all of the guns. |
 | Linking-yellow | Helped [[Radelite]] with all of the guns, except [[Gravity Gun]] Mk1. |
-| bisqwit | Helped [[Radelite]] with the Large [[Living Panel]].|
+| bisqwit | Helped [[Radelite]] with the Large [[Living Panels]].|
