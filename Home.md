@@ -14,9 +14,9 @@ Welcome to the Radelite's BEE2 package wiki!
 
 Hi there! This package plans to port all items made by [[Radelite]] to the latest version of [[BEE2]]. Find out who have contributed on [[Developers and Contributors]]. You can download BEE2 here: [![BEE2.4 Releases](https://img.shields.io/github/downloads/BEEmod/BEE2.4/total.svg?label=App)](https://github.com/BEEmod/BEE2.4/releases)
 
-You found more content made by Radelite or found a bug?  Before posting an issue be sure to check the list of known issues, in [[FAQ]].
+You found more content made by Radelite, found a bug or have an idea/improvement?  Before posting an issue be sure to check the list of known issues, in [[FAQ]].
 
-This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelite_BEE2_package/wiki/Home#to-do) at the bottom of this page to check what's missing.
+This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelite_BEE2_package/wiki/Home#to-do) at the bottom of this page to check what's missing.
 
 ## [[Items]] ##
 
@@ -26,7 +26,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - [[Gravity Gun]] Mk1
 - [[Gravity Gun]] Mk2
 - [[Living Panel]]
-- [[Large Living Panel]]
+- Large [[Living Panel]]
 - [[Paint Gun]] Mk1
 - [[Paint Gun]] Mk2
 - [[Portal Detector]]
@@ -56,6 +56,7 @@ This package (and this wiki) is incomplete! See [To-Do](https://github.com/ENDER
 - Fix [[Skybox]]
 - Fix [[Water Block]]
 - Add connections to the [[Fire Panel]]
+- Make [[Embedded Button]]'s (Sphere) entrance spherical
 - Alternate versions of items for different styles
 - [[Paint Gun]] MK3 and [[Gravity Gun]] MK3, `button_type`
 - Make new models
