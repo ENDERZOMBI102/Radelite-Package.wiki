@@ -1,6 +1,6 @@
 > **Warning** Make sure the **Living Panels** are far away from the player when the animation's playing. They still have some weird collisions when the animation's playing, but when the animation finishes the colissions are back to normal.
 
-The **Living Panels** are a set of two items made by [[Radelite]], [[ENDERZOMBI102]] and [[Libbybapa]]. They're panels with various selectable animations, meant to resemble the panels that are still building the test chamber on various occasions in the P2 Campaigns.
+The **Living Panels** are a set of two items made by [[Radelite]], [[ENDERZOMBI102]], [Libbybapa](https://github.com/Libbybapa) and **bisqwit** (although he only helped with the **Large Living Panels**). They're panels with various selectable animations, meant to resemble the panels that are still building the test chamber on various occasions in the P2 Campaigns.
 
  There's **Living Panels**, that are about ¼ of a panel, and **Large Living Panels**, that are about the size of a panel.
 
