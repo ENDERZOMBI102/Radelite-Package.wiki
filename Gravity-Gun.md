@@ -2,7 +2,7 @@
 
 > **Warning** DO NOT use items from the two different sets in one chamber, as bugs will happen. They might be impossible to fix. However, if you use two items from the same set, they will work properly, removing the older one and adding the new one.
 
-The **Gravity Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]] and [[Flash4433]]. It's a portal gun that can't shoot portals. Instead, it **pulls props** towards the player, or **pushes props** away from the player, like in **Half-Life 2**. There's a **Gravity Gun MK1** and a **Gravity Gun MK2**.
+The **Gravity Gun** is a set of two items made by [[Radelite]], [[ENDERZOMBI102]], [[Flash4433]], **Niin31** and **Linking-yellow** (although he only didn't help with the **Gravity Gun MK1**). It's a portal gun that can't shoot portals. Instead, it **pulls props** towards the player, or **pushes props** away from the player, like in **Half-Life 2**. There's a **Gravity Gun MK1** and a **Gravity Gun MK2**.
 
 ## Usage
 
