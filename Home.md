@@ -23,12 +23,10 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - [[Embedded Buttons]]
 - [[Activator Cubes]]
 - [[Fire Panel]]
-- [[Gravity Gun]] Mk1
-- [[Gravity Gun]] Mk2
+- [[Gravity Gun]]
 - [[Living Panels]]
 - Large [[Living Panels]]
-- [[Paint Gun]] Mk1
-- [[Paint Gun]] Mk2
+- [[Paint Gun]]
 - [[Portal Detector]]
 - [[Radio]]
 - [[SkyBox]]
