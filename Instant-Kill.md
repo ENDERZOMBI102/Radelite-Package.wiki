@@ -10,6 +10,6 @@ It's variant, the **Instant Win**, isn't actually instant. It has 2 seconds of a
 
 ## Gallery
 
-<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/trigger_killwin.png" width="64" height="64" />
-<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/trigger_kill.png" width="64" height="64" />
-<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/trigger_win.png" width="64" height="64" />
+<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/instant_killwin.png" width="64" height="64" />
+<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/instant_kill.png" width="64" height="64" />
+<img src="https://github.com/ENDERZOMBI102/Radelite_BEE2_package/blob/master/resources/BEE2/items/clean/instant_win.png" width="64" height="64" />
