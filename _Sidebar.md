@@ -4,7 +4,7 @@
     * [[Styles]]
 * Useful Information 
     * [[FAQ]]
-    * [[BEE2]]
+    * [[BEE2.4]]
     * [[Developers and Contributors]]
         * [[Radelite]]
         * [[ENDERZOMBI102]]
