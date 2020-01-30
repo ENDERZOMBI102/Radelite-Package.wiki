@@ -2,7 +2,7 @@ The **Turret Detector** is an item made by [[Radelite]] and [[ENDERZOMBI102]]. I
 
 ## Usage
 
- The **Turret Detector** works as a button for **Turrets**. It is unknown if it detects active and/or deactivated **turrets**. 
+ The **Turret Detector** works as a button for **Turrets**. It Doesn't care if a turret is off, ot will output.
 
 ## Gallery
 
