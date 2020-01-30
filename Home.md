@@ -26,7 +26,7 @@ This package is incomplete! See [To-Do](https://github.com/ENDERZOMBI102/Radelit
 - [[Gravity Gun]]
 - [[Instant Kill]]
 - [[Living Panels]]
-- Large [[Living Panels]]
+- [Large Living Panels]("https://github.com/ENDERZOMBI102/Radelite_BEE2_package/wiki/Living-Panels")
 - [[Paint Gun]]
 - [[Portal Detector]]
 - [[Radio]]
