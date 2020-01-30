@@ -5,6 +5,13 @@ Ehm sorry reader i have go wrong, this is the entry.
 ENDERZOMBI102, for short EZ102, is a IT student, he likes very much (maybe too much) Minecraft and the Portal series, his first contanct with BEE is on 2017/8 and he immediately thinks about a custom package, he waited literally a year for starting this package.
 In that time he accumulated 17 projects. And now they are 21/2
 
+## Quotes
+> Why this work???
+
+> How this work??
+
+> yeah, that require source code access, and we don't have that..... for now.
+
 ## Connections
 
 [Github](https://github.com/ENDERZOMBI102)
