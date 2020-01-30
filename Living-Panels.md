@@ -4,7 +4,7 @@ The **Living Panels** are a set of two items made by [[Radelite]], [[ENDERZOMBI1
 
  There's **Living Panels**, that are about ¼ of a panel, and **Large Living Panels**, that are about the size of a panel.
 
- The **Living Panels**' texture can be of a **normal wall*", **glass** or simply it's **skeleton**. The **Large Living Panels**' texture can be of a **normal wall**, **glass** or a **P1 wall**.
+ The **Living Panels**' texture can be of a **normal wall**, **glass** or simply it's **skeleton**. The **Large Living Panels**' texture can be of a **normal wall**, **glass** or a **P1 wall**.
 
 ## Usage
 
