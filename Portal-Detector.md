@@ -1,4 +1,4 @@
- The **Portal Detector** is a item created by [[Radelite]] and [[ENDERZOMBI102]]. [[Libbybapa]] made the P2 version. It outputs when a portal is placed on its panel. It's a trigger in the middle of two models. The models look like some sort of Fizzler Emitters.
+ The **Portal Detector** is a item created by [[Radelite]] and [[ENDERZOMBI102]]. [Libbybapa]("https://github.com/Libbybapa") made the P2 version. It outputs when a portal is placed on its panel. It's a trigger in the middle of two models. The models look like some sort of Fizzler Emitters.
 
 ## Usage
 
